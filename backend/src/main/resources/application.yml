@@ -4,13 +4,13 @@ server:
 spring:
   datasource:
     url: jdbc:mysql://localhost:3306/xuanjian?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
-    username: ${DB_USERNAME:root}
-    password: ${DB_PASSWORD:test}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:test}
     driver-class-name: com.mysql.cj.jdbc.Driver
   redis:
-    host: ${REDIS_HOST:localhost}
+    host: ${SPRING_REDIS_HOST:localhost}
     port: 6379
-    password: ${REDIS_PASSWORD:test}
+    password: ${SPRING_REDIS_PASSWORD:test}
     database: 5
     timeout: 3000ms
   jackson:

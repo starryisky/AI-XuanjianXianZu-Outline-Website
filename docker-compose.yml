@@ -4,18 +4,18 @@ services:
   backend:
     build:
       context: ./backend
-      dockerfile: backend/Dockerfile.txt
+      dockerfile: Dockerfile.txt
     container_name: xuanjian-backend
     ports:
       - "8080:8080"
     environment:
       SPRING_PROFILES_ACTIVE: docker
-      SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/xuanjian?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8mb4
+      SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/xuanjian?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
       SPRING_DATASOURCE_USERNAME: root
-      SPRING_DATASOURCE_PASSWORD: 197412xukang
+      SPRING_DATASOURCE_PASSWORD: HDlNs1ZpG5iR9D9I
       SPRING_REDIS_HOST: host.docker.internal
       SPRING_REDIS_PORT: 6379
-      SPRING_REDIS_PASSWORD: 197412
+      SPRING_REDIS_PASSWORD: 
     extra_hosts:
       - "host.docker.internal:host-gateway"
     networks:
